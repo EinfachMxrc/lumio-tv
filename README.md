@@ -16,8 +16,7 @@
 
 Lumio macht aus dem Zugang deines IPTV-Anbieters richtiges Fernsehen: umschalten wie gewohnt, ein TV-Guide mit Bildern, Filme und Serien mit „Weiterschauen“. Alles ist für die Fernbedienung gebaut.
 
-> [!IMPORTANT]
-> Lumio ist nur der Player. Sender, Filme und Zugänge sind **nicht** dabei, du brauchst einen eigenen Anbieter.
+> **Wichtig:** Lumio ist nur der Player. Sender, Filme und Zugänge sind **nicht** dabei, du brauchst einen eigenen Anbieter.
 
 <table>
   <tr>
@@ -56,8 +55,7 @@ https://github.com/EinfachMxrc/lumio-tv/releases/latest/download/lumio-latest.ap
 
 **4. Installieren und öffnen.** Fertig. Neue Versionen meldet Lumio ab jetzt selbst.
 
-> [!NOTE]
-> Fire-TV-Sticks mit **Vega OS** können keine Android-Apps installieren. Darauf läuft Lumio nicht.
+> **Gut zu wissen:** Fire-TV-Sticks mit **Vega OS** können keine Android-Apps installieren. Darauf läuft Lumio nicht.
 
 ## So geht's
 
